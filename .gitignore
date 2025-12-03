@@ -1,0 +1,27 @@
+# Compiled object files
+*.o
+*.a
+
+# Executables
+*.out
+*.exe
+
+# Build directories
+objs/
+
+# Binary files
+*.bin
+
+# PPM image outputs
+*.ppm
+
+# Zip archives
+*.zip
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
